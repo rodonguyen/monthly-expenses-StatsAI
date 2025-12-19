@@ -1,0 +1,21 @@
+---
+alwaysApply: true
+---
+
+## Step 1
+
+User will send AI images / documents of bank statements. Upon receiving the docs, write to `expenses.csv` with each transaction's name, amount. All transactions are to be recorded, including purchases and people transfers.
+
+The CSV will have these headers: Name, Amount, Category_num, Category_name
+
+## Step 2
+
+User will input some examples of Category_num. Each Category_num is associated with a category in ./categories.json.
+
+Once user finishes the examples, you will finish the rest with the Category_num. Leave Category_name empty for now.
+
+The output will be the same CSV but with Category_num all filled.
+
+## Step 3
+
+Run Python script xxx to output the monthly expenses report.
